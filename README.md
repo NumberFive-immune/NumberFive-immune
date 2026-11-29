@@ -70,4 +70,7 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 ### Measured from my public repositories (auto-updated weekly)
 
 <!--LANGS:START-->
+| Language | Share of code in my public repos |
+|---|---|
+| **Python** | `████████████████████` 100.0% |
 <!--LANGS:END-->
