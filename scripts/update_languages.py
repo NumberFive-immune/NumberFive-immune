@@ -1,4 +1,4 @@
-"""Rebuild the language table in README.md from the public repos of the profile owner.
+"""Rebuild the auto-updated blocks (language table, repo list) in README.md from the public repos of the profile owner.
 
 Runs in GitHub Actions (see .github/workflows/update-readme.yml). Counts bytes of code per
 language across public, non-fork repos and rewrites the block between the LANGS markers.
@@ -25,6 +25,7 @@ def api(path):
 
 def main():
     totals = {}
+    listed = []
     page = 1
     while True:
         repos = api(f"/users/{USER}/repos?per_page=100&page={page}&type=owner")
@@ -33,6 +34,9 @@ def main():
         for r in repos:
             if r["fork"] or r["name"].lower() == USER.lower():
                 continue
+            if (r["description"] and not r["archived"]
+                    and not r["name"].lower().endswith(".github.io")):
+                listed.append(r)
             for lang, n in api(f"/repos/{USER}/{r['name']}/languages").items():
                 if lang not in EXCLUDE:
                     totals[lang] = totals.get(lang, 0) + n
@@ -46,13 +50,21 @@ def main():
         lines.append(f"| **{lang}** | `{'█' * filled}{'░' * (BAR - filled)}` {pct:.1f}% |")
     block = "\n".join(lines)
 
+    listed.sort(key=lambda r: r["pushed_at"], reverse=True)
+    plines = ["| Repository | What it is | Main language |", "|---|---|---|"]
+    for r in listed[:10]:
+        plines.append(f"| [**{r['name']}**]({r['html_url']}) | {r['description'].replace('|', '/')} | {r['language'] or '-'} |")
+    pblock = "\n".join(plines)
+
     path = "README.md"
     s = open(path, encoding="utf-8").read()
-    new = re.sub(
-        r"(<!--LANGS:START-->).*?(<!--LANGS:END-->)",
-        lambda m: f"{m.group(1)}\n{block}\n{m.group(2)}",
-        s, flags=re.S,
-    )
+    new = s
+    for tag, text in (("LANGS", block), ("PROJECTS", pblock)):
+        new = re.sub(
+            rf"(<!--{tag}:START-->).*?(<!--{tag}:END-->)",
+            lambda m, t=text: f"{m.group(1)}\n{t}\n{m.group(2)}",
+            new, flags=re.S,
+        )
     if new != s:
         open(path, "w", encoding="utf-8").write(new)
         print("README updated")

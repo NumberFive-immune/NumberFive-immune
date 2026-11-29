@@ -55,6 +55,11 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 | [**Remote Hydraulic Lift**](https://numberfive-immune.github.io/hydraulic-lift/) | Node-RED control logic and dashboards with secure VPN networking |
 | [**NASA ORBIT / Project THRESHOLD**](https://numberfive-immune.github.io/nasa-orbit/) | Autonomous verification system integrating computer vision, multi-sensor fusion and AI decision support |
 
+### More from my repositories (auto-updated)
+
+<!--PROJECTS:START-->
+<!--PROJECTS:END-->
+
 ## Languages: where I use them
 
 | Language | What I build with it |
