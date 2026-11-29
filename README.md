@@ -57,20 +57,10 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 
 ## Languages: where I use them
 
-*Approximate share of my project work (self-estimated).*
-
-| Language | Share | What I build with it |
-|---|---|---|
-| **Python** | `█████████░░░░░░░░░░░` 45% | Computer vision pipelines (OpenCV, MediaPipe), data logging, ML experiments |
-| **C/C++** | `█████░░░░░░░░░░░░░░░` 25% | Arduino and microcontroller firmware, sensor and hardware control |
-| **JavaScript** | `███░░░░░░░░░░░░░░░░░` 15% | Web dashboards and mission-control interfaces |
-| **MATLAB** | `██░░░░░░░░░░░░░░░░░░` 10% | Engineering analysis and coursework |
-| **SQL** | `█░░░░░░░░░░░░░░░░░░░` 5% | Data queries and storage for projects |
-
-### Measured from my public repositories (auto-updated weekly)
-
-<!--LANGS:START-->
-| Language | Share of code in my public repos |
+| Language | What I build with it |
 |---|---|
-| **Python** | `████████████████████` 100.0% |
-<!--LANGS:END-->
+| **Python** | Computer vision pipelines (OpenCV, MediaPipe), data logging, ML experiments |
+| **C/C++** | Arduino and microcontroller firmware, sensor and hardware control |
+| **JavaScript** | Web dashboards and mission-control interfaces |
+| **MATLAB** | Engineering analysis and coursework |
+| **SQL** | Data queries and storage for projects |
