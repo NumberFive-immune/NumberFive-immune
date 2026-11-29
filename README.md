@@ -31,14 +31,14 @@
 
 ## About Me
 
-I'm an electrical engineering student (B.S. at California State University, Long Beach; A.S. from Santa Ana College, 4.0 GPA) who loves building software that controls and understands the physical world. I work across Python, C/C++ and JavaScript to build computer vision pipelines, AI-assisted tools, robotics software, and web dashboards.
+I'm an electrical engineering student (B.S. in Electrical Engineering at California State University, Long Beach; A.S. in Engineering and Physics from Santa Ana College, 4.0 GPA) who loves building software that controls and understands the physical world. I work across Python, C/C++ and JavaScript to build computer vision pipelines, AI-assisted tools, robotics software, and web dashboards.
 
 What I'm focused on:
 
 - 🧠 **AI & computer vision:** real-time pipelines with Python, OpenCV and MediaPipe, plus LLM and RAG applications
 - 🤖 **Robotics software:** Raspberry Pi, SLAM and Web UI control for a LiDAR inspection robot (EPICS in IEEE grant, Caltrans partnership)
 - 🌐 **Web dashboards & automation:** Node-RED and JavaScript dashboards for real-time monitoring and remote control
-- 🚀 **Leading teams:** Team Lead on NASA ORBIT 2026 (Complementary AI Award and Integration Bonus Award) and the NASA Space Apps Challenge 2026
+- 🚀 **Leading teams:** Team Lead on NASA ORBIT 2026 (Complementary AI Award and Integration Bonus Award), RIDER (IEEE EPICS grant) and the NASA Space Apps Challenge 2026
 
 See my work in the portfolio: **[numberfive-immune.github.io](https://numberfive-immune.github.io)**
 
@@ -59,5 +59,5 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=NumberFive-immune&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NumberFive-immune&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NumberFive-immune&layout=compact&hide=html,css&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
