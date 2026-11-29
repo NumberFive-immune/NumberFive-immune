@@ -1,16 +1,63 @@
-## Hi there 👋
+<h1 align="center">Hi! Welcome to my GitHub. My name is My Le. 👋</h1>
 
-<!--
-**NumberFive-immune/NumberFive-immune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NumberFive-immune&label=Profile%20views&color=2f6bff&style=flat" alt="Profile views">
+</p>
 
-Here are some ideas to get you started:
+<p align="center"><b>Electrical Engineering Student · Software, AI &amp; Robotics</b><br><i>“Engineering ideas into reality”</i></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with me:
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/my-le-622955263/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://numberfive-immune.github.io" target="_blank"><img src="https://skillicons.dev/icons?i=chrome" height="48" alt="Portfolio website"></a>&nbsp;&nbsp;
+  <a href="https://github.com/NumberFive-immune" target="_blank"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a>&nbsp;&nbsp;
+  <a href="mailto:mileyle2808@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
+</p>
+
+## Skills:
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,js,matlab,linux,git,github,opencv,pytorch,tensorflow,ros,raspberrypi,arduino" alt="Skills">
+</p>
+
+| | |
+|---|---|
+| **Programming** | Python · C/C++ · MATLAB · SQL · JavaScript · Linux · Git/GitHub |
+| **AI & Machine Learning** | OpenCV · MediaPipe · PyTorch · TensorFlow · LLM applications · RAG · AI-assisted development (Claude Code, GitHub Copilot, Gemini, GPT) |
+| **Robotics & Embedded** | ROS · Raspberry Pi · Arduino · ESP32 · UART · sensor integration · SLAM/LiDAR |
+| **Web & Automation** | Node-RED · JavaScript web dashboards · REST APIs · PLC automation |
+| **Networking** | TCP/IP · VPN (OpenVPN, Tailscale) · OpenWRT · LoRaWAN · Wi-Fi HaLow · mesh networking |
+
+## About Me
+
+I'm an electrical engineering student (B.S. at California State University, Long Beach; A.S. from Santa Ana College, 4.0 GPA) who loves building software that controls and understands the physical world. I work across Python, C/C++ and JavaScript to build computer vision pipelines, AI-assisted tools, robotics software, and web dashboards.
+
+What I'm focused on:
+
+- 🧠 **AI & computer vision:** real-time pipelines with Python, OpenCV and MediaPipe, plus LLM and RAG applications
+- 🤖 **Robotics software:** Raspberry Pi, SLAM and Web UI control for a LiDAR inspection robot (EPICS in IEEE grant, Caltrans partnership)
+- 🌐 **Web dashboards & automation:** Node-RED and JavaScript dashboards for real-time monitoring and remote control
+- 🚀 **Leading teams:** Team Lead on NASA ORBIT 2026 (Complementary AI Award and Integration Bonus Award) and the NASA Space Apps Challenge 2026
+
+See my work in the portfolio: **[numberfive-immune.github.io](https://numberfive-immune.github.io)**
+
+Please feel free to contact me with questions or opportunities: [mileyle2808@gmail.com](mailto:mileyle2808@gmail.com) · (714) 933-5006
+
+## Selected Software Work
+
+| Project | What I built |
+|---|---|
+| [**Morpheus computer vision**](https://numberfive-immune.github.io/computer-vision/) | Python/OpenCV/MediaPipe assessments for blink behavior, reaction time and movement metrics |
+| [**ONEIROS Mission Control**](https://oneiros.health/) | Web-based mission control with ML anomaly detection, explainable alerts, REST APIs and an AI/RAG assistant |
+| [**Project RIDER**](https://numberfive-immune.github.io/ride/) | Robot software stack: Raspberry Pi, LiDAR, SLAM, Web UI and long-range communication |
+| [**Real-Time Gesture Control**](https://numberfive-immune.github.io/gesture-control/) | Hand-landmark detection and gesture classification that turns video into text |
+| [**Remote Hydraulic Lift**](https://numberfive-immune.github.io/hydraulic-lift/) | Node-RED control logic and dashboards with secure VPN networking |
+| [**NASA ORBIT / Project THRESHOLD**](https://numberfive-immune.github.io/nasa-orbit/) | Autonomous verification system integrating computer vision, multi-sensor fusion and AI decision support |
+
+## My GitHub Stats:
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NumberFive-immune&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NumberFive-immune&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
