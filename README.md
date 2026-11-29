@@ -66,9 +66,3 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 | **JavaScript** | `███░░░░░░░░░░░░░░░░░` 15% | Web dashboards and mission-control interfaces |
 | **MATLAB** | `██░░░░░░░░░░░░░░░░░░` 10% | Engineering analysis and coursework |
 | **SQL** | `█░░░░░░░░░░░░░░░░░░░` 5% | Data queries and storage for projects |
-
-## My GitHub Stats:
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NumberFive-immune&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-</p>
