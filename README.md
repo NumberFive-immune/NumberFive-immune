@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/my-le-622955263/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="https://numberfive-immune.github.io" target="_blank"><img src="https://skillicons.dev/icons?i=chrome" height="48" alt="Portfolio website"></a>&nbsp;&nbsp;
+  <a href="https://numberfive-immune.github.io" target="_blank"><img src="assets/portfolio.svg" height="48" alt="Portfolio website"></a>&nbsp;&nbsp;
   <a href="https://github.com/NumberFive-immune" target="_blank"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a>&nbsp;&nbsp;
-  <a href="mailto:mileyle2808@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=mileyle2808@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
 </p>
 
 ## Skills:
