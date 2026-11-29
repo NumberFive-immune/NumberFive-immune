@@ -55,6 +55,16 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 | [**Remote Hydraulic Lift**](https://numberfive-immune.github.io/hydraulic-lift/) | Node-RED control logic and dashboards with secure VPN networking |
 | [**NASA ORBIT / Project THRESHOLD**](https://numberfive-immune.github.io/nasa-orbit/) | Autonomous verification system integrating computer vision, multi-sensor fusion and AI decision support |
 
+## Languages: where I use them
+
+| Language | What I build with it |
+|---|---|
+| **Python** | Computer vision pipelines (OpenCV, MediaPipe), data logging, ML experiments |
+| **C/C++** | Arduino and microcontroller firmware, sensor and hardware control |
+| **JavaScript** | Web dashboards and mission-control interfaces |
+| **MATLAB** | Engineering analysis and coursework |
+| **SQL** | Data queries and storage for projects |
+
 ## My GitHub Stats:
 
 <p align="center">
