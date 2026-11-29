@@ -58,6 +58,8 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 ### More from my repositories (auto-updated)
 
 <!--PROJECTS:START-->
+| Repository | What it is | Main language |
+|---|---|---|
 <!--PROJECTS:END-->
 
 ## Languages: where I use them
