@@ -42,7 +42,7 @@ What I'm focused on:
 
 See my work in the portfolio: **[numberfive-immune.github.io](https://numberfive-immune.github.io)**
 
-Please feel free to contact me with questions or opportunities: [mileyle2808@gmail.com](mailto:mileyle2808@gmail.com) · (714) 933-5006
+Please feel free to contact me with questions or opportunities: [mileyle2808@gmail.com](mailto:mileyle2808@gmail.com)
 
 ## Selected Software Work
 
