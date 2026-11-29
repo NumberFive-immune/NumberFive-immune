@@ -57,13 +57,15 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 
 ## Languages: where I use them
 
-| Language | What I build with it |
-|---|---|
-| **Python** | Computer vision pipelines (OpenCV, MediaPipe), data logging, ML experiments |
-| **C/C++** | Arduino and microcontroller firmware, sensor and hardware control |
-| **JavaScript** | Web dashboards and mission-control interfaces |
-| **MATLAB** | Engineering analysis and coursework |
-| **SQL** | Data queries and storage for projects |
+*Approximate share of my project work (self-estimated).*
+
+| Language | Share | What I build with it |
+|---|---|---|
+| **Python** | `█████████░░░░░░░░░░░` 45% | Computer vision pipelines (OpenCV, MediaPipe), data logging, ML experiments |
+| **C/C++** | `█████░░░░░░░░░░░░░░░` 25% | Arduino and microcontroller firmware, sensor and hardware control |
+| **JavaScript** | `███░░░░░░░░░░░░░░░░░` 15% | Web dashboards and mission-control interfaces |
+| **MATLAB** | `██░░░░░░░░░░░░░░░░░░` 10% | Engineering analysis and coursework |
+| **SQL** | `█░░░░░░░░░░░░░░░░░░░` 5% | Data queries and storage for projects |
 
 ## My GitHub Stats:
 
