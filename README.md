@@ -59,5 +59,4 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=NumberFive-immune&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NumberFive-immune&layout=compact&hide=html,css&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
