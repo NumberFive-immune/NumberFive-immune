@@ -66,3 +66,8 @@ Please feel free to contact me with questions or opportunities: [mileyle2808@gma
 | **JavaScript** | `███░░░░░░░░░░░░░░░░░` 15% | Web dashboards and mission-control interfaces |
 | **MATLAB** | `██░░░░░░░░░░░░░░░░░░` 10% | Engineering analysis and coursework |
 | **SQL** | `█░░░░░░░░░░░░░░░░░░░` 5% | Data queries and storage for projects |
+
+### Measured from my public repositories (auto-updated weekly)
+
+<!--LANGS:START-->
+<!--LANGS:END-->
